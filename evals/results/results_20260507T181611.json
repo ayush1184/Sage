@@ -1,0 +1,37 @@
+{
+  "timestamp": "20260507T181611",
+  "passed": 5,
+  "total": 5,
+  "cases": [
+    {
+      "id": "solar-largest-planet",
+      "query": "What is the largest planet in the solar system?",
+      "summary": "# Summary\n\n**Jupiter is the largest planet in the solar system.** It is a gas giant with a mass more than twice that of all the other planets combined. Jupiter has at least 95 known moons, including four large Galilean moons discovered by Galileo Galilei in 1610. Jupiter is one of eight planets in the solar system: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.",
+      "passed": true
+    },
+    {
+      "id": "gradient-descent",
+      "query": "Explain how gradient descent works.",
+      "summary": "# How Gradient Descent Works\n\nGradient descent is an optimization algorithm widely used in machine learning to minimize a loss function. The algorithm works by iteratively adjusting model parameters in the direction of steepest descent of the loss function \u2014 that is, in the direction opposite to the gradient. At each step, the parameters are updated by subtracting a small fraction of the gradient (determined by the learning rate) of the loss with respect to the parameters.\n\nKey variants include:\n- **Stochastic gradient descent (SGD)**: computes the gradient on a single training example per step\n- **Mini-batch gradient descent**: uses a small random subset of training examples\n\nGradient descent serves as the foundation for training deep neural networks.",
+      "passed": true
+    },
+    {
+      "id": "python-creator",
+      "query": "Who created Python and when was it first released?",
+      "summary": "# Answer\n\nPython was created by **Guido van Rossum** and first released in **1991**. Van Rossum began working on Python in the late 1980s as a successor to the ABC programming language, with the goal of creating a language that was easy to read and write. The language emphasizes code readability through significant indentation.",
+      "passed": true
+    },
+    {
+      "id": "transformer-paper",
+      "query": "What paper introduced the Transformer architecture?",
+      "summary": "# The Transformer Architecture Paper\n\nThe Transformer architecture was introduced in the 2017 paper **\"Attention Is All You Need\"** by Vaswani et al., published by researchers at Google Brain and Google Research. \n\nThe architecture relies entirely on self-attention mechanisms and eliminates recurrence and convolutions. It consists of an encoder and decoder, each composed of stacked layers of multi-head self-attention and feed-forward networks. Transformers process input sequences in parallel rather than sequentially, enabling efficient computation on modern hardware. The self-attention mechanism allows each token to attend to every other token in the sequence, effectively capturing long-range dependencies.\n\nTransformers became the foundation for major large language models including BERT, GPT, and subsequent generations of AI assistants.",
+      "passed": true
+    },
+    {
+      "id": "chromadb-embedding-model",
+      "query": "What is the default embedding model used by ChromaDB?",
+      "summary": "# Default Embedding Model Used by ChromaDB\n\nThe default embedding model used by ChromaDB is **all-MiniLM-L6-v2**, a sentence-transformer model. This model maps text to a 384-dimensional dense vector space. ChromaDB provides a built-in SentenceTransformerEmbeddingFunction that automatically downloads and runs the model locally, requiring no external API calls for embedding generation.",
+      "passed": true
+    }
+  ]
+}

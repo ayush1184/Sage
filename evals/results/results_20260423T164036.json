@@ -1,0 +1,37 @@
+{
+  "timestamp": "20260423T164036",
+  "passed": 5,
+  "total": 5,
+  "cases": [
+    {
+      "id": "solar-largest-planet",
+      "query": "What is the largest planet in the solar system?",
+      "summary": "# Answer\n\nThe largest planet in the solar system is Jupiter, a gas giant with a mass more than twice that of all the other planets combined. Jupiter has at least 95 known moons, including the four large Galilean moons discovered by Galileo Galilei in 1610.",
+      "passed": true
+    },
+    {
+      "id": "gradient-descent",
+      "query": "Explain how gradient descent works.",
+      "summary": "# How Gradient Descent Works\n\nGradient descent is an optimisation algorithm widely used in machine learning to minimise a loss function. The algorithm works by iteratively adjusting model parameters in the direction of the steepest descent of the loss function\u2014that is, in the direction opposite to the gradient. At each step, the parameters are updated by subtracting a small fraction of the gradient of the loss with respect to the parameters, with this fraction determined by the learning rate.\n\nSeveral variants exist: stochastic gradient descent (SGD) computes the gradient on a single training example per step, while mini-batch gradient descent uses a small random subset of training examples. Gradient descent serves as the foundation for training deep neural networks.",
+      "passed": true
+    },
+    {
+      "id": "python-creator",
+      "query": "Who created Python and when was it first released?",
+      "summary": "# Python Creation and Release\n\nPython was created by **Guido van Rossum** and first released in **1991**. Van Rossum began working on Python in the late 1980s as a successor to the ABC programming language, with the goal of creating a language that was easy to read and write. The language emphasizes code readability through the use of significant indentation. Python 2.0 was released in 2000 and Python 3.0 in 2008, with Python 2 reaching end-of-life in January 2020. Today, Python is managed by the Python Software Foundation (PSF) and consistently ranks as one of the most popular programming languages in the world.",
+      "passed": true
+    },
+    {
+      "id": "transformer-paper",
+      "query": "What paper introduced the Transformer architecture?",
+      "summary": "The Transformer architecture was introduced in the 2017 paper \"Attention Is All You Need\" by Vaswani et al., published by researchers at Google Brain and Google Research. The architecture relies entirely on self-attention mechanisms and eliminates recurrence and convolutions. Transformers process input sequences in parallel, making them highly efficient, and consist of an encoder and decoder with stacked layers of multi-head self-attention and feed-forward networks. This architecture became the foundation for large language models such as BERT and GPT.",
+      "passed": true
+    },
+    {
+      "id": "chromadb-embedding-model",
+      "query": "What is the default embedding model used by ChromaDB?",
+      "summary": "# ChromaDB's Default Embedding Model\n\nAccording to the source material, ChromaDB's default embedding model is **all-MiniLM-L6-v2**, which is a sentence-transformer model. This model maps text to a 384-dimensional dense vector space. ChromaDB provides a built-in SentenceTransformerEmbeddingFunction that automatically downloads and runs the model locally, eliminating the need for external API calls during embedding generation.",
+      "passed": true
+    }
+  ]
+}
